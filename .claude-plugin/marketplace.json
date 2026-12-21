@@ -1,0 +1,5 @@
+{
+  "name": "inline-paste",
+  "owner": { "name": "Trond Hindenes" },
+  "plugins": [{ "name": "inline-paste", "source": "./" }]
+}

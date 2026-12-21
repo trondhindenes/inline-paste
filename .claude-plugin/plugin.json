@@ -1,0 +1,1 @@
+{ "name": "inline-paste", "version": "0.1.0", "description": "Keep pasted text inline in the prompt box instead of collapsing it to [Pasted text #N]" }
